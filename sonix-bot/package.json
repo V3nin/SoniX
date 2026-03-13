@@ -1,0 +1,26 @@
+{
+  "name": "sonix-v1",
+  "version": "1.0.0",
+  "description": "SoniX V1 - Modular Discord security bot with anti-spam, raid detection, and risk analysis.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "check": "node --check index.js && node --check deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "security",
+    "moderation",
+    "cybersecurity",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
