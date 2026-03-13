@@ -46,4 +46,12 @@ if (!process.env.DISCORD_TOKEN) {
   process.exit(1);
 }
 
+process.on('unhandledRejection', (error) => {
+  console.error('Unhandled promise rejection:', error);
+});
+
+process.on('uncaughtException', (error) => {
+  console.error('Uncaught exception:', error);
+});
+
 client.login(process.env.DISCORD_TOKEN);

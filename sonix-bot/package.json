@@ -7,7 +7,10 @@
   "scripts": {
     "start": "node index.js",
     "deploy": "node deploy-commands.js",
-    "check": "node --check index.js && node --check deploy-commands.js"
+    "check": "node --check index.js && node --check deploy-commands.js",
+    "start:pm2": "pm2 start ecosystem.config.js",
+    "logs:pm2": "pm2 logs sonix-v1",
+    "restart:pm2": "pm2 restart sonix-v1"
   },
   "keywords": [
     "discord",
